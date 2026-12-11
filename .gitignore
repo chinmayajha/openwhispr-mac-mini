@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage/
+coverage.xml
+.metrics/
+
+# Secrets & local runtime state
+secrets.env
+credentials.env
+*.enc
+*_deploy_key*
+*.sqlite
+*.db
+
+# macOS & Swift builds
+.DS_Store
+*.app/
+.build/
+
+# Large model weights & generated audio
+*.gguf
+*.wav
+*.ogg
+*.m4a
+*.mp3
+*.aiff
+*.bin
+*.safetensors
