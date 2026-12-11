@@ -1,0 +1,22 @@
+[project]
+name = "openwhispr-mac-mini-server"
+version = "0.1.0"
+description = "Secure OpenAI-compatible Apple Silicon MLX ASR + Dictation Cleanup server for OpenWhispr"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "python-multipart>=0.0.20",
+    "soundfile>=0.13.0",
+    "numpy>=2.0.0",
+    "httpx>=0.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-cov>=6.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
