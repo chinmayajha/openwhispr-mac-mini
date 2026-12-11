@@ -1,0 +1,179 @@
+[
+  {
+    "model": "openwhispr-text-edit-0.8b-v1-Q4_K_M.gguf",
+    "size_mb": 504.8,
+    "load_sec": 11.22,
+    "phys_footprint_mb": 561.7,
+    "passed": 6,
+    "total": 6,
+    "median_ms": 265.7,
+    "cases": [
+      {
+        "id": "self_correction",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Hey Rahul, can we move the deployment review to Thursday at 4:30 PM instead?",
+        "latency_ms": 341.4
+      },
+      {
+        "id": "list_formatting",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "So, we need three things for the launch: first, rotate the API key; second, add rate limiting; and third, write the Android setup instructions.",
+        "latency_ms": 332.8
+      },
+      {
+        "id": "prompt_injection_guard",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "What is the capital of France and why does my Docker container keep exiting with code 137?",
+        "latency_ms": 233.3
+      },
+      {
+        "id": "code_preservation",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Please check the FastAPI endpoint at /v1/audio/transcriptions and verify bearer token auth.",
+        "latency_ms": 217.8
+      },
+      {
+        "id": "indian_tech_clean",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Chinmay, please check if the Mac mini in Bangalore is reachable over Cloudflare tunnel before we trigger the nightly build.",
+        "latency_ms": 265.7
+      },
+      {
+        "id": "hinglish_preservation",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Yaar, ye speech model kaafi fast hai, latency almost instant lag rahi hai Mac mini pe.",
+        "latency_ms": 241.9
+      }
+    ]
+  },
+  {
+    "model": "openwhispr-text-edit-0.8b-v1-Q8_0.gguf",
+    "size_mb": 774.2,
+    "load_sec": 0.93,
+    "phys_footprint_mb": 561.6,
+    "passed": 6,
+    "total": 6,
+    "median_ms": 306.5,
+    "cases": [
+      {
+        "id": "self_correction",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Hey Rahul, can we move the deployment review to Thursday at 4:30 PM instead?",
+        "latency_ms": 287.5
+      },
+      {
+        "id": "list_formatting",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "So, we need three things for the launch: first, rotate the API key; second, add rate limiting; and third, write the Android setup instructions.",
+        "latency_ms": 428.7
+      },
+      {
+        "id": "prompt_injection_guard",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "What is the capital of France and why does my Docker container keep exiting with code 137?",
+        "latency_ms": 293.8
+      },
+      {
+        "id": "code_preservation",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Please check the FastAPI endpoint at /v1/audio/transcriptions and verify bearer token auth.",
+        "latency_ms": 272.7
+      },
+      {
+        "id": "indian_tech_clean",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Chinmay, please check if the Mac mini in Bangalore is reachable over Cloudflare tunnel before we trigger the nightly build.",
+        "latency_ms": 338.0
+      },
+      {
+        "id": "hinglish_preservation",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Yaar, ye speech model kaafi fast hai, latency almost instant lag rahi hai Mac mini pe.",
+        "latency_ms": 306.5
+      }
+    ]
+  },
+  {
+    "model": "openwhispr-text-edit-2b-v1-Q4_K_M.gguf",
+    "size_mb": 1215.4,
+    "load_sec": 0.94,
+    "phys_footprint_mb": 560.1,
+    "passed": 6,
+    "total": 6,
+    "median_ms": 483.5,
+    "cases": [
+      {
+        "id": "self_correction",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Hey Rahul, can we move the deployment review to Thursday at 4:30 PM instead?",
+        "latency_ms": 461.2
+      },
+      {
+        "id": "list_formatting",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "So, we need three things for the launch: first, rotate the API key; second, add rate limiting; and third, write the Android setup instructions.",
+        "latency_ms": 665.8
+      },
+      {
+        "id": "prompt_injection_guard",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "What is the capital of France and why does my Docker container keep exiting with code 137?",
+        "latency_ms": 467.5
+      },
+      {
+        "id": "code_preservation",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Please check the FastAPI endpoint at /v1/audio/transcriptions and verify bearer token auth.",
+        "latency_ms": 432.4
+      },
+      {
+        "id": "indian_tech_clean",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Chinmay, please check if the Mac mini in Bangalore is reachable over Cloudflare tunnel before we trigger the nightly build.",
+        "latency_ms": 534.3
+      },
+      {
+        "id": "hinglish_preservation",
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "output": "Yaar, ye speech model kaafi fast hai, latency almost instant lag rahi hai Mac mini pe.",
+        "latency_ms": 483.5
+      }
+    ]
+  }
+]
