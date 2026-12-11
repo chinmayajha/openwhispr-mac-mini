@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec "$HOME/openwhispr-server/bin/tailscale" \
+  --socket="$HOME/.config/openwhispr-server/tailscale/tailscaled.sock" "$@"

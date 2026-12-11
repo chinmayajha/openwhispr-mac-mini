@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.openwhispr.tailscaled</string>
+  <key>ProgramArguments</key>
+  <array><string>/Users/__USER__/openwhispr-server/deploy/run_tailscaled.sh</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>5</integer>
+  <key>StandardOutPath</key><string>/Users/__USER__/openwhispr-server/logs/tailscaled.out.log</string>
+  <key>StandardErrorPath</key><string>/Users/__USER__/openwhispr-server/logs/tailscaled.err.log</string>
+</dict>
+</plist>
