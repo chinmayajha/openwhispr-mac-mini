@@ -7,6 +7,8 @@ __pycache__/
 .coverage
 coverage/
 coverage.xml
+coverage.json
+coverage.lcov
 .metrics/
 
 # Secrets & local runtime state
